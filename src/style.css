@@ -1,0 +1,199 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* NAV */
+.navbar {
+  background-color: #4db6ac;
+  padding: 10px 0;
+  text-align: center;
+  font-size: 30px;
+  height:30px;
+}
+
+.navbar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav a:hover {
+  color: #ffeb3b;     /* cambia el color */
+  text-decoration: underline;  /* subraya */
+}
+
+/* Secciones */
+.section {
+  display: none;
+  padding: 0;
+}
+
+.section.active {
+  display: block;
+}
+
+/* Bloque de imagen para headings */
+.heading-block {
+  position: relative;
+  width: 100%;
+  height: 200px;             /* mitad de pantalla, puedes poner 100vh */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 0px;         /* baja el texto */
+  text-align: center;
+  color: white;
+  overflow: hidden
+}
+
+.heading-block::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4); /* transparencia */
+  z-index: 0;
+}
+
+.heading-block h1,
+.heading-block h4 {
+  position: relative;
+  z-index: 1;
+  margin: 10px 0;
+}
+
+.heading-block h1 {
+  font-size: 48px;
+  font-weight: 700;
+  text-shadow: 2px 2px 2px
+}
+
+.heading-block h4 {
+  font-size: 1.2em;
+  font-weight: 500;
+  text-shadow: 1px 1px 1px
+}
+
+.section h2 {
+text-align: center;
+font-weight: 700;
+color: #333;
+font-size:30px;
+  margin:15px;
+}
+
+.section p{
+margin: 30px;
+font-size: 22px;
+color: #555;
+  text-align:justify
+  
+}
+
+#informacion .img-right {
+  float: right;             /* Imagen a la derecha */
+  width: 550px;             /* Ajusta el ancho si lo deseas */
+  margin: 0 0 10px 15px;    /* espacio: arriba = 0, derecha = 0, abajo = 10px, izquierda = 15px */
+  border: 2px solid #ccc;
+  padding: 5px;
+  background: #fff;
+}
+
+#informacion .img-left {
+  float: left;             /* Imagen a la derecha */
+  width: 350px;      
+  /* Ajusta el ancho si lo deseas */
+  height: 280px;
+  margin: 10px 15px 10px 0px;    /* espacio: arriba = 0, derecha = 0, abajo = 10px, izquierda = 15px */
+  border: 1px solid #ccc;
+  padding: 5px;
+  background: #fff;
+}
+.sangria {
+  display: block;   /* permite varias líneas */
+  margin-left: 420px;       /* todas las líneas se corren */
+  max-width: 100%;          /* evita que se baje debajo de la imagen */
+  text-align: justify;     /* opcional, para justificar */
+}
+
+.sangriaa {
+  display: block;   /* permite varias líneas */
+  margin-left: 40px;       /* todas las líneas se corren */
+  max-width: 100%;          /* evita que se baje debajo de la imagen */
+  text-align: justify;     /* opcional, para justificar */
+}
+  #informacion .img-1 {
+  float: right;             /* Imagen a la derecha */
+  width: 400px;      
+  /* Ajusta el ancho si lo deseas */
+  height: 400px;
+  margin: 10px 0px 10px 15px;    /* espacio: arriba = 0, derecha = 0, abajo = 10px, izquierda = 15px */
+  border: 1px solid #ccc;
+  padding: 5px;
+  background: #fff;
+}
+.img-2 {
+  float: left;             /* Imagen a la derecha */
+  width: 350px;      
+  /* Ajusta el ancho si lo deseas */
+  height: 330px;
+  margin: 10px 15px 10px 15px;    /* espacio: arriba = 0, derecha = 0, abajo = 10px, izquierda = 15px */
+  border: 1px solid #ccc;
+  padding: 5px;
+  background: #fff;
+}
+
+#informacion .img-3 {
+  float: right;             /* Imagen a la derecha */
+  width: 350px;      
+  /* Ajusta el ancho si lo deseas */
+  height: 330px;
+  margin: 10px 0px 10px 15px;    /* espacio: arriba = 0, derecha = 0, abajo = 10px, izquierda = 15px */
+  border: 1px solid #ccc;
+  padding: 5px;
+  background: #fff;
+}
+.img-4 {
+  float: right;             /* Imagen a la derecha */
+  width: 450px;      
+  /* Ajusta el ancho si lo deseas */
+  margin: 10px 15px 10px 15px;    /* espacio: arriba = 0, derecha = 0, abajo = 10px, izquierda = 15px */
+  border: 1px solid #ccc;
+  padding: 5px;
+  background: #fff;
+}
+.img-5 {
+  float: right;             /* Imagen a la derecha */
+  width: 275px;      
+  /* Ajusta el ancho si lo deseas */
+  margin: 10px 15px 10px 15px;    /* espacio: arriba = 0, derecha = 0, abajo = 10px, izquierda = 15px */
+  border: 1px solid #ccc;
+  padding: 5px;
+  background: #fff;
+}
+
+.img-6 {
+  float: right;             /* Imagen a la derecha */
+  width: 400px;
+  /* Ajusta el ancho si lo deseas */
+  margin: 10px 15px 10px 15px;    /* espacio: arriba = 0, derecha = 0, abajo = 10px, izquierda = 15px */
+  border: 1px solid #ccc;
+  padding: 5px;
+  background: #fff;
+}
